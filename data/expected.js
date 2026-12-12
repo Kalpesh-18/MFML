@@ -1,0 +1,377 @@
+(function(){
+/* Generated from the reader inventories: every practice problem ID found in each source file. */
+MFML.expected = [
+ {
+  "file": "practice_problems/Practice_Problems_Lectur1.pdf",
+  "topic": "linsys",
+  "ids": [
+   "PP1-1",
+   "PP1-2",
+   "PP1-3",
+   "PP1-4",
+   "PP1-5",
+   "PP1-6",
+   "PP1-7",
+   "PP1-8",
+   "PP1-9",
+   "PP1-10"
+  ]
+ },
+ {
+  "file": "practice_problems/Practice_Problems_Lectur2.pdf",
+  "topic": "vspace",
+  "ids": [
+   "PP2-S1Q1",
+   "PP2-S1Q2",
+   "PP2-S1Q3",
+   "PP2-S1Q4",
+   "PP2-S1Q5",
+   "PP2-S1Q6",
+   "PP2-S2Q1",
+   "PP2-S2Q2",
+   "PP2-S2Q3",
+   "PP2-S2Q4",
+   "PP2-S2Q5",
+   "PP2-S2Q6",
+   "PP2-S3Q1",
+   "PP2-S3Q2",
+   "PP2-S3Q3",
+   "PP2-S3Q4",
+   "PP2-S3Q5",
+   "PP2-S3Q6"
+  ]
+ },
+ {
+  "file": "practice_problems/Practice_Problems_Lectur3.pdf",
+  "topic": "inner",
+  "ids": [
+   "PP3-Q1",
+   "PP3-Q2",
+   "PP3-Q3",
+   "PP3-Q4",
+   "PP3-Q5",
+   "PP3-Q6",
+   "PP3-Q7",
+   "PP3-Q8"
+  ]
+ },
+ {
+  "file": "practice_problems/Practice_Problems_Lectur1_4_and_5.pdf",
+  "topic": "eig",
+  "ids": [
+   "PP45-1",
+   "PP45-2",
+   "PP45-3",
+   "PP45-4",
+   "PP45-5",
+   "PP45-6",
+   "PP45-7",
+   "PP45-8",
+   "PP45-9",
+   "PP45-10",
+   "PP45-11",
+   "PP45-12",
+   "PP45-13",
+   "PP45-14",
+   "PP45-15",
+   "PP45-16",
+   "PP45-17"
+  ]
+ },
+ {
+  "file": "practice_problems/Practice_Problems_Lecture6.pdf",
+  "topic": "grad",
+  "ids": [
+   "PP6-1",
+   "PP6-2",
+   "PP6-3",
+   "PP6-4",
+   "PP6-5",
+   "PP6-6",
+   "PP6-7",
+   "PP6-8"
+  ]
+ },
+ {
+  "file": "practice_problems/Practice_Problems_Lecture7.pdf",
+  "topic": "taylor / grad",
+  "ids": [
+   "PP7-A1",
+   "PP7-A2",
+   "PP7-A3",
+   "PP7-B1",
+   "PP7-B2",
+   "PP7-B3",
+   "PP7-C1",
+   "PP7-C2",
+   "PP7-C3"
+  ]
+ },
+ {
+  "file": "practice_problems/Lecture9_GradientDescent_Practice.pdf",
+  "topic": "gd",
+  "ids": [
+   "L9P-1",
+   "L9P-2",
+   "L9P-3",
+   "L9P-4",
+   "L9P-5",
+   "L9P-6",
+   "L9P-7",
+   "L9P-8",
+   "L9P-9",
+   "L9P-10",
+   "L9P-11",
+   "L9P-12"
+  ]
+ },
+ {
+  "file": "practice_problems/Lecture10_Optimization_Practice.pdf",
+  "topic": "gd",
+  "ids": [
+   "L10P-1",
+   "L10P-2",
+   "L10P-3",
+   "L10P-4",
+   "L10P-5",
+   "L10P-6",
+   "L10P-7"
+  ]
+ },
+ {
+  "file": "practice_problems/MFML_GD_Optimizers_Practice_Set.pdf",
+  "topic": "optim",
+  "ids": [
+   "GDO-1",
+   "GDO-2",
+   "GDO-3",
+   "GDO-4",
+   "GDO-5",
+   "GDO-6",
+   "GDO-7"
+  ]
+ },
+ {
+  "file": "practice_problems/Lagrange-KKT-Duality-Practice-Set.pdf",
+  "topic": "kkt",
+  "ids": [
+   "LKD-1",
+   "LKD-2",
+   "LKD-3",
+   "LKD-4",
+   "LKD-5",
+   "LKD-6",
+   "LKD-7",
+   "LKD-8",
+   "LKD-9",
+   "LKD-10",
+   "LKD-11",
+   "LKD-12",
+   "LKD-13",
+   "LKD-14",
+   "LKD-15"
+  ]
+ },
+ {
+  "file": "practice_problems/Support_Vector_Machines_Companion.pdf (Chapter 12 questions)",
+  "topic": "svm",
+  "ids": [
+   "SVMC-Q1",
+   "SVMC-Q2",
+   "SVMC-Q3",
+   "SVMC-Q4",
+   "SVMC-Q5",
+   "SVMC-Q6",
+   "SVMC-Q7",
+   "SVMC-Q8",
+   "SVMC-Q9",
+   "SVMC-Q10",
+   "SVMC-Q11",
+   "SVMC-Q12",
+   "SVMC-Q13",
+   "SVMC-Q14",
+   "SVMC-Q15",
+   "SVMC-Q16",
+   "SVMC-Q17"
+  ]
+ },
+ {
+  "file": "Companion_Doc/Lecture_13_Companion.pdf (questions Q1-Q7)",
+  "topic": "pca",
+  "ids": [
+   "G13C-Q1",
+   "G13C-Q2",
+   "G13C-Q3",
+   "G13C-Q4",
+   "G13C-Q5",
+   "G13C-Q6",
+   "G13C-Q7"
+  ]
+ },
+ {
+  "file": "MFML_Combined_Practice_Set_1.pdf",
+  "topic": "all (see map)",
+  "ids": [
+   "CPS1-1",
+   "CPS1-2",
+   "CPS1-3",
+   "CPS1-4",
+   "CPS1-5",
+   "CPS1-6",
+   "CPS1-7",
+   "CPS1-8",
+   "CPS1-9",
+   "CPS1-10",
+   "CPS1-11",
+   "CPS1-12",
+   "CPS1-13",
+   "CPS1-14",
+   "CPS1-15",
+   "CPS1-16",
+   "CPS1-17",
+   "CPS1-18",
+   "CPS1-19",
+   "CPS1-20",
+   "CPS1-21",
+   "CPS1-22",
+   "CPS1-23",
+   "CPS1-24",
+   "CPS1-25",
+   "CPS1-26",
+   "CPS1-27",
+   "CPS1-28",
+   "CPS1-29",
+   "CPS1-30",
+   "CPS1-31",
+   "CPS1-32",
+   "CPS1-33",
+   "CPS1-34",
+   "CPS1-35",
+   "CPS1-36",
+   "CPS1-37",
+   "CPS1-38",
+   "CPS1-39",
+   "CPS1-40",
+   "CPS1-41",
+   "CPS1-42",
+   "CPS1-43",
+   "CPS1-44",
+   "CPS1-45",
+   "CPS1-46",
+   "CPS1-47",
+   "CPS1-48",
+   "CPS1-49",
+   "CPS1-50",
+   "CPS1-51",
+   "CPS1-52",
+   "CPS1-53",
+   "CPS1-54",
+   "CPS1-55",
+   "CPS1-56",
+   "CPS1-57",
+   "CPS1-58",
+   "CPS1-59",
+   "CPS1-60",
+   "CPS1-61",
+   "CPS1-62"
+  ]
+ },
+ {
+  "file": "WEBINAR2.pdf (Problems 1-10)",
+  "topic": "inner / eig / taylor",
+  "ids": [
+   "W2-1",
+   "W2-2",
+   "W2-3",
+   "W2-4",
+   "W2-5",
+   "W2-6",
+   "W2-7",
+   "W2-8",
+   "W2-9",
+   "W2-10"
+  ]
+ },
+ {
+  "file": "Webinar-3_ Updated .pdf (Problems)",
+  "topic": "gd",
+  "ids": [
+   "WEB3-1",
+   "WEB3-2",
+   "WEB3-3",
+   "WEB3-4"
+  ]
+ },
+ {
+  "file": "Endsem Practice materials/MFML_ZC416_Practice_Paper.pdf (Q1-Q7)",
+  "topic": "all (see map)",
+  "ids": [
+   "PP-1",
+   "PP-2",
+   "PP-3",
+   "PP-4",
+   "PP-5",
+   "PP-6",
+   "PP-7"
+  ]
+ },
+ {
+  "file": "Endsem Practice materials/MFML_ZC416_Solved_Practice_Set.pdf (52 problems)",
+  "topic": "all (see map)",
+  "ids": [
+   "SPS-1",
+   "SPS-2",
+   "SPS-3",
+   "SPS-4",
+   "SPS-5",
+   "SPS-6",
+   "SPS-7",
+   "SPS-8",
+   "SPS-9",
+   "SPS-10",
+   "SPS-11",
+   "SPS-12",
+   "SPS-13",
+   "SPS-14",
+   "SPS-15",
+   "SPS-16",
+   "SPS-17",
+   "SPS-18",
+   "SPS-19",
+   "SPS-20",
+   "SPS-21",
+   "SPS-22",
+   "SPS-23",
+   "SPS-24",
+   "SPS-25",
+   "SPS-26",
+   "SPS-27",
+   "SPS-28",
+   "SPS-29",
+   "SPS-30",
+   "SPS-31",
+   "SPS-32",
+   "SPS-33",
+   "SPS-34",
+   "SPS-35",
+   "SPS-36",
+   "SPS-37",
+   "SPS-38",
+   "SPS-39",
+   "SPS-40",
+   "SPS-41",
+   "SPS-42",
+   "SPS-43",
+   "SPS-44",
+   "SPS-45",
+   "SPS-46",
+   "SPS-47",
+   "SPS-48",
+   "SPS-49",
+   "SPS-50",
+   "SPS-51",
+   "SPS-52"
+  ]
+ }
+];
+})();
